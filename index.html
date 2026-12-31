@@ -225,6 +225,27 @@
   .ch-nav-prev { background: rgba(166,118,255,0.16); border: 1px solid rgba(166,118,255,0.45); color: #e9d8ff; }
   .ch-nav-prev:hover { background: rgba(166,118,255,0.3); }
   .ch-nav-home { background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.28); color: #ffffff; }
+  .back-close-btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+    height: 36px; padding: 0 12px; border-radius: 9999px; flex-shrink: 0;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.24);
+    color: #f8fafc; font-size: 12px; font-weight: 600; letter-spacing: 0.02em;
+    cursor: pointer;
+    transition: background 0.2s ease, border-color 0.2s ease, transform 0.16s ease;
+  }
+  .back-close-btn:hover { background: rgba(255, 255, 255, 0.16); border-color: rgba(255, 255, 255, 0.42); transform: translateY(-1px); }
+  .back-close-btn:active { transform: scale(0.95); }
+  .back-close-btn.icon-only { width: 36px; padding: 0; font-size: 18px; line-height: 1; }
+  html[data-theme="light"] .back-close-btn {
+    background: rgba(15, 23, 42, 0.06);
+    border-color: rgba(15, 23, 42, 0.20);
+    color: #0f172a;
+  }
+  html[data-theme="light"] .back-close-btn:hover {
+    background: rgba(15, 23, 42, 0.12);
+    border-color: rgba(15, 23, 42, 0.34);
+  }
   .ch-nav-home:hover { background: rgba(255,255,255,0.18); }
   .ch-nav-next { background: #083ea8; border: 1px solid rgba(0,218,255,0.55); color: #ffffff; }
   .ch-nav-next:hover { background: #0b4fd1; }
@@ -962,20 +983,26 @@
 
   <!-- VOLUME I VIEW -->
   <section id="view-vol1" class="view-panel hidden">
-    <div class="mb-6">
-      <div class="font-mono text-xs tracking-widest text-cyan-400 mb-1">VOLUME I</div>
-      <h2 class="text-2xl sm:text-3xl font-extrabold text-white">Set Theory, Real Numbers &amp; Topology of ℝ</h2>
-      <div class="razor-slash w-40 mt-2"></div>
+    <div class="mb-6 flex items-start justify-between gap-3">
+      <div class="min-w-0">
+        <div class="font-mono text-xs tracking-widest text-cyan-400 mb-1">VOLUME I</div>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-white">Set Theory, Real Numbers &amp; Topology of ℝ</h2>
+        <div class="razor-slash w-40 mt-2"></div>
+      </div>
+      <button type="button" class="back-close-btn" data-back aria-label="Go Back" title="Back">&#8592; Back</button>
     </div>
     <div id="vol1-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
   </section>
 
   <!-- VOLUME II VIEW -->
   <section id="view-vol2" class="view-panel hidden">
-    <div class="mb-6">
-      <div class="font-mono text-xs tracking-widest text-amber-400 mb-1">VOLUME II</div>
-      <h2 class="text-2xl sm:text-3xl font-extrabold text-white">Sequences &amp; Infinite Series</h2>
-      <div class="razor-slash w-40 mt-2"></div>
+    <div class="mb-6 flex items-start justify-between gap-3">
+      <div class="min-w-0">
+        <div class="font-mono text-xs tracking-widest text-amber-400 mb-1">VOLUME II</div>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-white">Sequences &amp; Infinite Series</h2>
+        <div class="razor-slash w-40 mt-2"></div>
+      </div>
+      <button type="button" class="back-close-btn" data-back aria-label="Go Back" title="Back">&#8592; Back</button>
     </div>
     <div id="vol2-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
   </section>
@@ -987,9 +1014,10 @@
         <div class="font-mono text-xs tracking-widest text-emerald-400 mb-1">SUMMARY &amp; KEY RESULTS</div>
         <h2 class="text-2xl sm:text-3xl font-extrabold text-white">Formulas, Convergence Tests &amp; Counterexamples</h2>
       </div>
-      <div class="flex gap-2">
+      <div class="flex items-center gap-2">
         <button id="sum-v1-btn" class="tab-btn active">Volume I</button>
         <button id="sum-v2-btn" class="tab-btn">Volume II</button>
+        <button type="button" class="back-close-btn" data-back aria-label="Go Back" title="Back">&#8592; Back</button>
       </div>
     </div>
     <div id="summary-content" class="space-y-4"></div>
@@ -997,10 +1025,13 @@
 
   <!-- INTERACTIVE MATH LABS VIEW -->
   <section id="view-labs" class="view-panel hidden">
-    <div class="mb-6">
-      <div class="font-mono text-xs tracking-widest text-violet-400 mb-1">INTERACTIVE VISUALIZERS</div>
-      <h2 class="text-2xl sm:text-3xl font-extrabold text-white">Live Real Analysis Labs</h2>
-      <div class="razor-slash w-40 mt-2"></div>
+    <div class="mb-6 flex items-start justify-between gap-3">
+      <div class="min-w-0">
+        <div class="font-mono text-xs tracking-widest text-violet-400 mb-1">INTERACTIVE VISUALIZERS</div>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-white">Live Real Analysis Labs</h2>
+        <div class="razor-slash w-40 mt-2"></div>
+      </div>
+      <button type="button" class="back-close-btn" data-back aria-label="Go Back" title="Back">&#8592; Back</button>
     </div>
 
     <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
@@ -1081,6 +1112,7 @@
         <div id="drawer-meta" class="font-mono text-[11px] tracking-wider text-cyan-400 mb-0.5"></div>
         <h3 id="drawer-title" class="text-lg sm:text-xl font-bold text-white leading-snug"></h3>
       </div>
+      <button type="button" class="back-close-btn icon-only" data-back aria-label="Back / Close" title="Back">&times;</button>
     </div>
     <div id="drawer-filters" class="flex flex-wrap items-center gap-1.5 mt-3"></div>
   </div>
@@ -1092,7 +1124,16 @@
 <script>
 const CHAPTERS = JSON.parse(document.getElementById('book-data').textContent);
 
-function switchView(viewId) {
+let currentView = 'home';
+let navHistory = [];
+
+function switchView(viewId, opts) {
+  const o = opts || {};
+  if (!o.skipHistory && viewId !== currentView) {
+    navHistory.push({ view: currentView, scrollY: window.scrollY || 0 });
+    if (navHistory.length > 30) navHistory.shift();
+  }
+  currentView = viewId;
   document.querySelectorAll('.view-panel').forEach(p => p.classList.add('hidden'));
   const target = document.getElementById('view-' + viewId);
   if (target) target.classList.remove('hidden');
@@ -1108,8 +1149,32 @@ function switchView(viewId) {
       });
     }
   }
-  window.scrollTo({ top: 0, behavior: 'smooth' });
+  if (typeof o.restoreScrollY === 'number') {
+    window.scrollTo({ top: o.restoreScrollY, behavior: 'auto' });
+  } else {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
 }
+
+function goBack() {
+  const lb = document.getElementById('diag-lightbox');
+  if (lb && lb.classList.contains('open')) {
+    lb.classList.remove('open');
+    return;
+  }
+  const dr = document.getElementById('topic-drawer');
+  if (dr && dr.classList.contains('open')) {
+    if (typeof closeDrawer === 'function') closeDrawer();
+    return;
+  }
+  if (navHistory.length > 0) {
+    const prev = navHistory.pop();
+    switchView(prev.view, { skipHistory: true, restoreScrollY: prev.scrollY });
+  } else {
+    switchView('home', { skipHistory: true, restoreScrollY: 0 });
+  }
+}
+document.querySelectorAll('[data-back]').forEach(b => b.addEventListener('click', goBack));
 document.querySelectorAll('.tab-btn[data-view]').forEach(b => b.addEventListener('click', () => {
   if (typeof closeDrawer === 'function') closeDrawer();
   switchView(b.dataset.view);
@@ -1144,10 +1209,11 @@ function refreshToHome() {
   if (sc) sc.classList.add('hidden');
   if (sr) { sr.innerHTML = ''; sr.classList.add('hidden'); }
   document.querySelectorAll('.part-block.open').forEach(pb => pb.classList.remove('open'));
+  navHistory = [];
   baseAngle = 0;
   smoothScroll = 0;
   window.scrollTo({ top: 0, behavior: 'auto' });
-  switchView('home');
+  switchView('home', { skipHistory: true, restoreScrollY: 0 });
   window.scrollTo({ top: 0, behavior: 'auto' });
   replayHomeAnimations();
   // Real browser reload on hosted / file URLs (fallback animation replay above works inside Canvas previews too)
