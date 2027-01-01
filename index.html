@@ -1043,6 +1043,245 @@
   html[data-theme="light"] #view-summary .tab-btn { background: rgba(15, 23, 42, 0.06) !important; color: #0f172a !important; border: 1px solid rgba(15, 23, 42, 0.18) !important; }
   html[data-theme="light"] #view-summary .tab-btn.active { background: #083ea8 !important; color: #ffffff !important; border-color: #083ea8 !important; }
 
+
+  /* ===== DESKTOP / PC RESPONSIVE LAYOUT & SIZING (mobile < 1024px untouched) ===== */
+  @media (min-width: 1024px) {
+    :root { --nav-h: 64px; }
+
+    #main-navbar > div {
+      max-width: 1360px !important;
+      height: 64px !important;
+      padding-left: 32px !important;
+      padding-right: 32px !important;
+    }
+    #main-navbar .brand-swap.nav-logo-swap,
+    #main-navbar .brand-swap.nav-logo-swap img {
+      height: 44px !important;
+    }
+    #main-navbar button[data-jump="home"] .leading-tight > div:first-child {
+      font-size: 13.5px !important;
+      letter-spacing: 0.08em !important;
+    }
+    #main-navbar button[data-jump="home"] .leading-tight > div:last-child {
+      font-size: 11px !important;
+    }
+
+    main {
+      max-width: 1360px !important;
+      padding-left: 32px !important;
+      padding-right: 32px !important;
+      padding-top: 88px !important;
+      padding-bottom: 64px !important;
+    }
+
+    /* Home Hero balanced for desktop viewport */
+    #hero-content {
+      min-height: calc(100vh - 128px) !important;
+      padding-top: 24px !important;
+      padding-bottom: 28px !important;
+    }
+    #hero-content .max-w-2xl {
+      max-width: 760px !important;
+    }
+    #hero-content .ai-search-inner {
+      padding: 6px 18px !important;
+    }
+    #hero-content .ai-search-input {
+      font-size: 15.5px !important;
+      padding-top: 8px !important;
+      padding-bottom: 8px !important;
+    }
+    #hero-content .brand-swap.w-48 {
+      width: 268px !important;
+    }
+    #hero-content h1 {
+      font-size: clamp(3.6rem, 5vw, 4.7rem) !important;
+      line-height: 1.06 !important;
+      margin-bottom: 14px !important;
+    }
+    #hero-content p.transcribe-in {
+      font-size: 17px !important;
+      max-width: 680px !important;
+      line-height: 1.55 !important;
+    }
+    #hero-content button[data-jump] {
+      padding: 12px 24px !important;
+      font-size: 15px !important;
+      border-radius: 14px !important;
+    }
+
+    /* Section Headers (Vol I, Vol II, Summary, Labs) */
+    #view-vol1 h2, #view-vol2 h2, #view-summary h2, #view-labs h2 {
+      font-size: 2.15rem !important;
+      line-height: 1.18 !important;
+    }
+    #view-vol1 .mb-6, #view-vol2 .mb-6, #view-summary .mb-6, #view-labs .mb-6 {
+      margin-bottom: 28px !important;
+    }
+
+    /* Volume grids spacing */
+    #vol1-grid, #vol2-grid {
+      gap: 22px !important;
+    }
+
+    /* Summary section: full-width table cards + roomy typography */
+    #summary-content > .grid {
+      gap: 22px !important;
+    }
+    #view-summary .math-box {
+      padding: 24px 28px !important;
+    }
+    #view-summary .math-box:has(.sum-table) {
+      grid-column: 1 / -1 !important;
+    }
+    #view-summary .sum-card-title {
+      font-size: 16.5px !important;
+      margin-bottom: 14px !important;
+    }
+    #view-summary .sum-pill {
+      font-size: 10.5px !important;
+      padding: 3px 9px !important;
+    }
+    #view-summary .sum-list {
+      font-size: 14.5px !important;
+      line-height: 1.65 !important;
+    }
+    #view-summary .sum-list li {
+      padding: 8px 0 !important;
+    }
+    #view-summary .sum-table {
+      font-size: 13.5px !important;
+    }
+    #view-summary .sum-table thead th {
+      padding: 10px 14px !important;
+      font-size: 11.5px !important;
+      letter-spacing: 0.06em !important;
+    }
+    #view-summary .sum-table tbody td {
+      padding: 10px 14px !important;
+      line-height: 1.55 !important;
+    }
+
+    /* Interactive Labs: fix squashed canvas proportions on wide PC cards */
+    #view-labs > .grid {
+      gap: 24px !important;
+    }
+    #view-labs .glass-card {
+      padding: 24px !important;
+    }
+    #view-labs .glass-card h3 {
+      font-size: 17.5px !important;
+    }
+    #view-labs select {
+      font-size: 14px !important;
+      padding: 9px 32px 9px 12px !important;
+    }
+    #view-labs .relative.h-56 {
+      height: 280px !important;
+    }
+    #view-labs .relative.h-48 {
+      height: 256px !important;
+    }
+    #view-labs .relative.h-44 {
+      height: 236px !important;
+    }
+    #view-labs .font-mono.text-xs,
+    #view-labs .font-mono[class*="text-[11px]"] {
+      font-size: 12.5px !important;
+      line-height: 1.55 !important;
+    }
+
+    /* Chapter Reading Drawer: wider balanced reading sheet on PC */
+    #topic-drawer {
+      width: 100vw !important;
+    }
+    #drawer-scroll > div:first-child {
+      padding: 22px 34px !important;
+    }
+    #drawer-title {
+      font-size: 1.55rem !important;
+      line-height: 1.28 !important;
+    }
+    #drawer-body {
+      padding: 26px 34px 48px !important;
+      font-size: 15.5px !important;
+      line-height: 1.72 !important;
+    }
+    #drawer-body .math-box {
+      padding: 20px 24px !important;
+    }
+    #drawer-body img {
+      max-width: min(640px, 100%) !important;
+      margin-left: auto !important;
+      margin-right: auto !important;
+    }
+  }
+
+  @media (min-width: 1440px) {
+    #main-navbar > div,
+    main {
+      max-width: 1440px !important;
+      padding-left: 40px !important;
+      padding-right: 40px !important;
+    }
+    #hero-content .brand-swap.w-48 {
+      width: 292px !important;
+    }
+    #view-labs .relative.h-56 { height: 295px !important; }
+    #view-labs .relative.h-48 { height: 270px !important; }
+    #view-labs .relative.h-44 { height: 248px !important; }
+    #topic-drawer {
+      width: 100vw !important;
+    }
+  }
+
+
+  /* Balanced inner chapter grid inside collapsible Part cards (fixes orphan cards & stretched empty voids on 980px+ Desktop Mode and PC) */
+  .part-ch-grid {
+    display: grid;
+    gap: 14px;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    align-items: stretch;
+  }
+  @media (max-width: 639px) {
+    .part-ch-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+  /* Ensure single-column full-width Part accordions never stretch vertically to match a taller neighbor */
+  #vol1-grid, #vol2-grid {
+    display: grid;
+    grid-template-columns: 1fr !important;
+    align-items: start !important;
+  }
+  #vol1-grid .part-block, #vol2-grid .part-block {
+    width: 100%;
+    height: auto !important;
+  }
+
+
+  /* Full-screen Chapter Reader on ALL screens (Mobile, Phone Desktop Mode, Tablet & PC) */
+  #topic-drawer {
+    left: 0 !important;
+    right: 0 !important;
+    width: 100% !important;
+    max-width: 100vw !important;
+    border-left: none !important;
+    box-shadow: none !important;
+  }
+  #drawer-scroll > div:first-child,
+  #drawer-body {
+    width: 100%;
+    max-width: 1120px;
+    margin-left: auto;
+    margin-right: auto;
+    box-sizing: border-box;
+  }
+  #drawer-scroll > div:first-child {
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+  }
+
 </style>
 </head>
 <body>
@@ -1138,7 +1377,7 @@
       </div>
       <button type="button" class="back-close-btn" data-back aria-label="Go Back" title="Back">&#8592; Back</button>
     </div>
-    <div id="vol1-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+    <div id="vol1-grid" class="grid grid-cols-1 gap-4 items-start"></div>
   </section>
 
   <!-- VOLUME II VIEW -->
@@ -1151,7 +1390,7 @@
       </div>
       <button type="button" class="back-close-btn" data-back aria-label="Go Back" title="Back">&#8592; Back</button>
     </div>
-    <div id="vol2-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+    <div id="vol2-grid" class="grid grid-cols-1 gap-4 items-start"></div>
   </section>
 
   <!-- SUMMARY & KEY RESULTS VIEW -->
@@ -1702,7 +1941,7 @@ PART_GROUPS.forEach((pg, gIdx) => {
   const body = document.createElement('div');
   body.className = 'part-body';
   const innerGrid = document.createElement('div');
-  innerGrid.className = 'grid sm:grid-cols-2 lg:grid-cols-3 gap-4';
+  innerGrid.className = 'part-ch-grid';
   chs.forEach(c => innerGrid.appendChild(makeCard(c)));
   body.appendChild(innerGrid);
 
